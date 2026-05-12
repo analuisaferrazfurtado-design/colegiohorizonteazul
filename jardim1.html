@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jardim 1 - Colégio Horizonte Azul</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-turma="jardim1">
+  <header>
+    <h1>Jardim 1</h1>
+    <p>Detalhes da turma Jardim 1</p>
+  </header>
+  <main>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="frequencia">Frequência</button>
+      <button class="tab-btn" data-tab="notas">Notas</button>
+      <button class="tab-btn" data-tab="atividades">Atividades</button>
+    </div>
+    <div id="tab-panel" class="tab-panel"></div>
+  </main>
+  <footer>
+    <button id="backButton" class="app-button" type="button">Voltar</button>
+  </footer>
+  <script src="turma.js"></script>
+  <script>
+    var backButton = document.getElementById('backButton');
+    if (backButton) {
+      backButton.addEventListener('click', function() {
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          window.location.href = 'index.html#dashboard';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

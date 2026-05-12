@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>App Horizonte Azul</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="app-frame">
+      <div class="login-screen" id="loginScreen">
+        <div class="brand-top">
+          <div class="brand-badge">💙</div>
+          <div>
+            <p class="brand-label">Colégio Horizonte Azul</p>
+            <h1>Bem-vindo</h1>
+          </div>
+        </div>
+        <p class="login-intro">Faça login para acessar a agenda, avisos, frequência e mais.</p>
+        <form id="loginForm" class="login-form">
+          <label for="userName">Nome</label>
+          <input type="text" id="userName" placeholder="Seu nome completo" required>
+          <label for="userEmail">E-mail</label>
+          <input type="email" id="userEmail" placeholder="seu@exemplo.com" required>
+          <label for="userClass">Turma</label>
+          <select id="userClass" required>
+            <option value="Maternal">Maternal</option>
+            <option value="Jardim 1">Jardim 1</option>
+            <option value="Jardim 2">Jardim 2</option>
+          </select>
+          <button type="submit" class="app-button">Entrar</button>
+        </form>
+      </div>
+
+      <div class="dashboard-screen hidden" id="dashboardScreen">
+        <header class="dashboard-header">
+          <div class="profile-circle" id="profilePhoto">AB</div>
+          <div>
+            <p class="small-label">Bem-vindo,</p>
+            <h2 id="welcomeName">Usuário</h2>
+            <p class="profile-class" id="profileClass">Turma: Maternal</p>
+            <p class="date-label" id="dateToday">Segunda-feira, 1 de janeiro</p>
+            <button id="viewProfileBtn" class="profile-link" type="button">Ver perfil</button>
+          </div>
+        </header>
+
+        <div class="profile-card hidden" id="profileCard">
+          <h3>Perfil do aluno</h3>
+          <p><strong>Nome:</strong> <span id="profileName">Usuário</span></p>
+          <p><strong>E-mail:</strong> <span id="profileEmail">seu@exemplo.com</span></p>
+          <p><strong>Turma:</strong> <span id="profileClassValue">Maternal</span></p>
+        </div>
+
+        <section class="dashboard-panel">
+          <p class="dashboard-subtitle">Acesso rápido às principais áreas do aplicativo.</p>
+          <div class="bubble-grid">
+            <button class="bubble-card bubble-agenda" aria-label="Abrir Agenda" data-action="Agenda">📅<span>Agenda</span></button>
+            <button class="bubble-card bubble-aviso" aria-label="Abrir Avisos" data-action="Avisos">🔔<span>Avisos</span></button>
+            <button class="bubble-card bubble-mensagem" aria-label="Abrir Mensagens" data-action="Mensagens">💬<span>Mensagens</span></button>
+            <button class="bubble-card bubble-frequencia" aria-label="Abrir Frequência" data-action="Frequência">📊<span>Frequência</span><span class="bubble-percentage">92%</span></button>
+            <button class="bubble-card bubble-alimentacao" aria-label="Abrir Alimentação" data-action="Alimentação">🍎<span>Alimentação</span></button>
+            <button class="bubble-card bubble-financeiro" aria-label="Abrir Financeiro" data-action="Financeiro">💰<span>Financeiro</span></button>
+            <button class="bubble-card bubble-boletos" aria-label="Abrir Boletos" data-action="Boletos">🧾<span>Boletos</span></button>
+            <button class="bubble-card bubble-mais" aria-label="Abrir Mais" data-action="Mais">✨<span>Mais</span></button>
+          </div>
+          <div class="bubble-action-message hidden" id="bubbleActionMessage">Selecione um item acima para ver mais detalhes.</div>
+        </section>
+
+        <section class="events-section">
+          <div class="section-title">
+            <h3>Próximos eventos</h3>
+            <p>Fique por dentro das principais datas da escola.</p>
+          </div>
+          <div class="event-list">
+            <div class="event-item">
+              <p class="event-name">Feira de Ciências</p>
+              <p class="event-meta">05/06 · 09:00 · Ginásio</p>
+            </div>
+            <div class="event-item">
+              <p class="event-name">Reunião de Pais</p>
+              <p class="event-meta">10/06 · 18:30 · Sala de Eventos</p>
+            </div>
+            <div class="event-item">
+              <p class="event-name">Dia do Esporte</p>
+              <p class="event-meta">18/06 · 08:00 · Quadra</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="info-cards">
+          <div class="info-card">
+            <h3>Próxima aula</h3>
+            <p>Matemática às 09:00 com o Professor João.</p>
+          </div>
+          <div class="info-card">
+            <h3>Alerta importante</h3>
+            <p>Não esqueça de trazer o lanche especial na sexta-feira.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

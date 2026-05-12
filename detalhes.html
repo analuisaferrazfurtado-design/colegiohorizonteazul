@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes - Colégio Horizonte Azul</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="app-frame">
+      <header class="dashboard-header">
+        <div>
+          <p class="small-label">Detalhes</p>
+          <h2 id="detailTitle">Carregando...</h2>
+          <p id="detailSubtitle" class="profile-class">Informações adicionais sobre o item selecionado.</p>
+        </div>
+      </header>
+
+      <main class="details-main">
+        <div class="details-card">
+          <p id="detailDescription">Carregando as características...</p>
+          <div id="agendaCalendarContainer" class="agenda-calendar-container hidden">
+            <div class="agenda-header">
+              <h3>Calendário do mês</h3>
+              <span id="agendaMonthLabel"></span>
+            </div>
+            <div id="agendaCalendar" class="agenda-calendar-grid"></div>
+          </div>
+          <div id="frequencyCard" class="frequency-card hidden">
+            <div class="frequency-ring"><span id="frequencyPercent">0%</span></div>
+            <div class="frequency-info">
+              <h3>Frequência do aluno</h3>
+              <p id="frequencyText">Carregando dados de presença...</p>
+            </div>
+          </div>
+          <ul id="detailCharacteristics" class="detail-list"></ul>
+        </div>
+        <button id="backButton" class="app-button">Voltar</button>
+      </main>
+    </div>
+  </div>
+
+  <script src="detalhes.js"></script>
+</body>
+</html>
